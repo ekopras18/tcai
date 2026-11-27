@@ -67,7 +67,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       { label: "File Formats", value: "JSON, XLIFF, PO, YAML, Markdown, DOCX" },
       { label: "Register Fidelity", value: "Strict cultural, legal & technical register" }
     ],
-    image: "https://i.postimg.cc/Xv1tMNsY/image1.jpg",
+    image: "https://i.postimg.cc/4yXWr2hB/image1.jpg",
     description:
       "Accurate human-powered translation tailored for technical manuals, enterprise software interfaces, marketing collateral, and cross-border communications. Our qualified native linguists ensure semantic fidelity, appropriate cultural register, and consistent terminology management across diverse language pairs.",
     scopeOfWork: [
@@ -109,10 +109,10 @@ export const SERVICES_DATA: ServiceItem[] = [
       }
     ],
     th: {
-      title: "แปลภาษา (Translate)",
+      title: "แปล (Translate)",
       shortSummary:
         "บริการแปลภาษาและการปรับเนื้อหาให้เข้ากับท้องถิ่นโดยผู้เชี่ยวชาญ รองรับการสื่อสารทางธุรกิจและผลิตภัณฑ์ดิจิทัลหลากหลายภาษา",
-      overviewHeadline: "การแปลภาษาและการปรับภาษาให้เข้ากับบริบททางวัฒนธรรมโดยนักภาษาศาสตร์เจ้าของภาษา",
+      overviewHeadline: "บริการแปลภาษาและปรับเนื้อหาให้สอดคล้องกับวัฒนธรรมท้องถิ่น โดยนักภาษาศาสตร์เจ้าของภาษา",
       category: "ภาษาและการปรับเนื้อหาให้เข้ากับท้องถิ่น",
       domainBadge: "ระบบวิศวกรรมภาษาศาสตร์หลายภาษา",
       technicalMetric: "40+ คู่ภาษา · ความสอดคล้องของคำศัพท์ 99.2% · ซิงค์ฐานความจำ CAT",
@@ -123,7 +123,7 @@ export const SERVICES_DATA: ServiceItem[] = [
         { label: "ความเที่ยงตรงของระดับภาษา", value: "ตรงตามบริบทวัฒนธรรม กฎหมาย และเทคนิค" }
       ],
       description:
-        "บริการแปลโดยผู้เชี่ยวชาญที่เป็นมนุษย์ ออกแบบมาโดยเฉพาะสำหรับคู่มือทางเทคนิค ส่วนติดต่อผู้ใช้ซอฟต์แวร์องค์กร สื่อการตลาด และการสื่อสารข้ามพรมแดน นักภาษาศาสตร์เจ้าของภาษาของเรารับประกันความถูกต้องของความหมาย ระดับภาษาที่เหมาะสมกับวัฒนธรรม และการจัดการคำศัพท์ที่สม่ำเสมอตลอดทุกคู่ภาษา",
+        "ให้บริการแปลภาษาหลากหลายคู่ภาษาอย่างมืออาชีพ พร้อมปรับสำนวนและบริบททางภาษาให้เหมาะสมกับวัฒนธรรมของแต่ละประเทศ โดยทีมผู้เชี่ยวชาญและนักภาษาศาสตร์เจ้าของภาษาที่มีคุณสมบัติเหมาะสม เพื่อให้ได้งานแปลที่ถูกต้อง แม่นยำ และเป็นธรรมชาติ ครอบคลุมงานแปลหลากหลายประเภท ทั้งคู่มือทางเทคนิค อินเทอร์เฟซซอฟต์แวร์สำหรับองค์กร เอกสารทางการตลาด และการสื่อสารทางธุรกิจระหว่างประเทศ โดยให้ความสำคัญกับความถูกต้องของเนื้อหา การเลือกใช้ภาษาให้เหมาะสมกับกลุ่มเป้าหมาย และความสม่ำเสมอของคำศัพท์เฉพาะในทุกคู่ภาษา",
       scopeOfWork: [
         "แปลเอกสารทางเทคนิคและคู่มือวิศวกรรม",
         "แปลส่วนติดต่อผู้ใช้ (UI Strings) สำหรับซอฟต์แวร์ เว็บไซต์ และแอปพลิเคชันมือถือ",

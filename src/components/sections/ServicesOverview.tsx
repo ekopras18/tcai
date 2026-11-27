@@ -67,7 +67,7 @@ export const ServicesOverview: React.FC = () => {
   };
 
   const serviceImages: Record<string, string> = {
-    translate: "https://i.postimg.cc/Xv1tMNsY/image1.jpg",
+    translate: "https://i.postimg.cc/4yXWr2hB/image1.jpg",
     asr: "https://i.postimg.cc/nLSN8V3q/image2.jpg",
     tts: "https://i.postimg.cc/1z7bxRvP/image3.jpg",
     "data-collection": "https://i.postimg.cc/1z7bxRv4/image4.jpg",
