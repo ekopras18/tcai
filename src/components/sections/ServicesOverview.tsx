@@ -4,6 +4,11 @@ import { useNavigation } from "../../context/NavigationContext";
 import { useLanguage } from "../../context/LanguageContext";
 import { SectionHeading } from "../ui/SectionHeading";
 import { FadeInView, StaggerContainer, StaggerItem } from "../ui/FadeInView";
+import image1 from "../../assets/images/image1.avif";
+import image2 from "../../assets/images/image2.avif";
+import image3 from "../../assets/images/image3.avif";
+import image4 from "../../assets/images/image4.avif";
+import image5 from "../../assets/images/image5.avif";
 import { 
   Languages, 
   Database, 
@@ -67,11 +72,11 @@ export const ServicesOverview: React.FC = () => {
   };
 
   const serviceImages: Record<string, string> = {
-    translate: "https://i.postimg.cc/4yXWr2hB/image1.jpg",
-    asr: "https://i.postimg.cc/nLSN8V3q/image2.jpg",
-    tts: "https://i.postimg.cc/1z7bxRvP/image3.jpg",
-    "data-collection": "https://i.postimg.cc/1z7bxRv4/image4.jpg",
-    "video-service": "https://i.postimg.cc/g0t19cgc/image5.jpg"
+    translate: image1,
+    asr: image2,
+    tts: image3,
+    "data-collection": image4,
+    "video-service": image5
   };
 
   return (
